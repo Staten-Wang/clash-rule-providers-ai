@@ -1,0 +1,19 @@
+# NAME: Antigravity
+# AUTHOR: WangMieMie
+# REPO: https://github.com/Staten-Wang/clash-rule-providers-ai
+# UPDATED: 2026-12-08 21:42:47
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 6
+# TOTAL: 11
+payload:
+  - DOMAIN,antigravity-pa.googleapis.com
+  - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,cloudcode-pa.googleapis.com
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
+  - DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+  - DOMAIN-SUFFIX,aicode.googleapis.com
+  - DOMAIN-SUFFIX,aida.googleapis.com
+  - DOMAIN-SUFFIX,aiplatform.googleapis.com
+  - DOMAIN-SUFFIX,antigravity-unleash.goog
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
